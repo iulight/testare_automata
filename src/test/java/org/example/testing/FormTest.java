@@ -24,7 +24,7 @@ public class FormTest {
     static public String LAST_NAME = "Iuliana";
     static public String EMAIL = "loghiniulia2@gmail.com";
     static public String GENDER="Female";
-    static public String NUMBER = "069263595";
+    static public String NUMBER = "0692635956";
     static public String DATE = "23 Sep 2005";
     static public String SUBJECT = "Maths";
     static public String HOBBY = "Sports";
